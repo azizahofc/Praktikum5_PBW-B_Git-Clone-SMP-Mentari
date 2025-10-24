@@ -35,6 +35,8 @@ Website SMP Mentari Ceria adalah aplikasi web sederhana yang dibangun dengan Lar
 
 - ✅ **Tampilan Kegiatan Sekolah** - Showcase kegiatan terbaru dengan card design
 - ✅ **Buku Tamu Digital** - Pengunjung dapat meninggalkan pesan
+  <img width="1149" height="816" alt="Cuplikan layar 2025-10-24 172035" src="https://github.com/user-attachments/assets/85dca643-145e-4c2d-8473-919546b0cba0" />
+
 - ✅ **Form Validasi** - Validasi input untuk nama, email, dan pesan
 - ✅ **Real-time Feedback** - Notifikasi sukses/error setelah submit
 - ✅ **Responsive Design** - Tampilan optimal di semua device
